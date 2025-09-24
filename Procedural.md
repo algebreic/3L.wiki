@@ -1,6 +1,6 @@
 # Basic Framework
 
-![[Pasted image 20250917093131.png]]
+<img width="872" height="425" alt="image" src="https://github.com/user-attachments/assets/d3e2f2a9-0f04-4d3e-a837-77ab566876a0" />
 
 # How-Procedural Review 
 
